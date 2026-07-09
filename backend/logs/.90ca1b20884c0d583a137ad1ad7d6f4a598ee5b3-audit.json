@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logs\\.90ca1b20884c0d583a137ad1ad7d6f4a598ee5b3-audit.json",
+    "files": [
+        {
+            "date": 1783604578797,
+            "name": "logs\\exceptions-2026-07-09.log",
+            "hash": "5e21fb6e728351a35df7965e0161f05626a8d70debe52213cd3769cc85f56add"
+        }
+    ],
+    "hashType": "sha256"
+}

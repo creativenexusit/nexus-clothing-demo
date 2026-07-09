@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const { authenticate } = require('../middlewares/auth');
+router.use(authenticate);
+router.get('/profile', async (req, res) => res.json({ success: true }));
+router.put('/profile', async (req, res) => res.json({ success: true }));
+router.post('/addresses', async (req, res) => res.json({ success: true }));
+router.put('/addresses/:id', async (req, res) => res.json({ success: true }));
+router.delete('/addresses/:id', async (req, res) => res.json({ success: true }));
+router.patch('/addresses/:id/default', async (req, res) => res.json({ success: true }));
+module.exports = router;
